@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a Computer Engineering student passionate abou
 
 Here are some of the main repositories I've built or contributed to:
 
-### [Maze Solver Robo](https://github.com/shahdfarraj/Chinatown-32-ENCS4380)
+### [Maze Solver Robot](https://github.com/shahdfarraj/Chinatown-32-ENCS4380)
 A team Micromouse project for my ENCS4380 course. The maze-solving code is written in C and runs in the MMS simulator, and the robot's 3D chassis is designed in Onshape.
 
 ### [Dynamic Characteristics Toolkit](https://github.com/shahdfarraj/encs4380-Homeworks-Chinatown-)
